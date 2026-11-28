@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Training data and temporary output (not needed to run the cell)
+data/dataset/
+_insp/
+dist/
+
+# New camera captures; the two sample frames in data/captured_frames are kept
+data/captured_frames/*
+!data/captured_frames/calibration_frame.png
+!data/captured_frames/overlay_live.png
+
+.DS_Store
+Thumbs.db
